@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated speech output
+audio/
+*.wav
+
+# Local secrets / machine-specific overrides - never commit
+.env
+config.local.py

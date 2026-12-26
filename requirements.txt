@@ -1,0 +1,10 @@
+# SK Jarvis core has NO third-party dependencies.
+#
+# main.py talks to Ollama using only the Python 3.12 standard library
+# (urllib) and plays sound with winsound (Windows standard library).
+#
+# Text-to-speech is provided by Piper, which intentionally lives in its
+# own virtual environment next to this project (..\piper-env) with
+# piper-tts 1.9.2 installed there - see README.md. It is not a
+# dependency of this project's Python on purpose: the two environments
+# stay independent so either can be rebuilt without breaking the other.
